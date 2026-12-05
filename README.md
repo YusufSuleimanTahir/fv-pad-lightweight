@@ -4,7 +4,7 @@ A 488,386-parameter CNN that decides whether a finger vein image comes from a re
 
 This repository is a **clean reimplementation by the first author** of:
 
-> Y. S. Tahir, B. A. Rosdi, A. D. Jarno, N. Z. Zamri and N. I. Roslan, "A lightweight CNN for finger vein presentation attack detection: multi-material analysis and limitations of supervised learning," *International Journal of Biometrics*, Inderscience, in press.
+> Y. S. Tahir, B. A. Rosdi, A. D. Jarno, N. Z. Zamri and N. I. Roslan, "A lightweight and robust approach to finger vein presentation attack detection," *International Journal of Biometrics*, Inderscience, in press.
 
 It was rebuilt from the paper's architecture table and experimental settings, not copied from the original experiment code, and every number below was produced by this code. The paper's own figures are shown next to them for comparison. Where the two differ, this README says so.
 
@@ -102,7 +102,7 @@ The model follows the paper's architecture table exactly and has **488,386 param
 
 ```bibtex
 @article{tahir_fvpad_inpress,
-  title   = {A lightweight {CNN} for finger vein presentation attack detection: multi-material analysis and limitations of supervised learning},
+  title   = {A lightweight and robust approach to finger vein presentation attack detection},
   author  = {Tahir, Yusuf Suleiman and Rosdi, Bakhtiar Affendi and Jarno, Ahmad Dahari and Zamri, Nor Zarina and Roslan, Nur Iylia},
   journal = {International Journal of Biometrics},
   note    = {In press}
